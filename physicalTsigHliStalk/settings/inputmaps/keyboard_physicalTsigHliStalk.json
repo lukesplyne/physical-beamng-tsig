@@ -1,0 +1,24 @@
+{
+    "bindings": [
+        {
+            "control": ",",
+            "action": "physicalTsigHliStalk_temp_left_tsig"
+        },
+        {
+            "control": ".",
+            "action": "physicalTsigHliStalk_temp_right_tsig"
+        },
+        {
+            "control": "alt n",
+            "action": "physicalTsigHliStalk_temp_foglights"
+        },
+        {
+            "control": "n",
+            "action": "physicalTsigHliStalk_temp_lowbeams"
+        },
+        {
+            "control": "shift n",
+            "action": "physicalTsigHliStalk_temp_highbeams"
+        },
+    ],
+}

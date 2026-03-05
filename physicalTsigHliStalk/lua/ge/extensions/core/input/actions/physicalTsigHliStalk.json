@@ -1,0 +1,7 @@
+{
+    "physicalTsigHliStalk_temp_left_tsig":  {"cat": "vehicle", "order": 21.5, "ctx": "vlua", "onDown": "electrics.set_left_signal(true, false)", "onUp": "electrics.set_left_signal(false, false)", "title": "Left Signal (Momentary)", "desc": "Momentary input for the left turn signal."},
+    "physicalTsigHliStalk_temp_right_tsig": {"cat": "vehicle", "order": 21.6, "ctx": "vlua", "onDown": "electrics.set_right_signal(true, false)", "onUp": "electrics.set_right_signal(false, false)", "title": "Right Signal (Momentary)", "desc": "Momentary input for the right turn signal."},
+    "physicalTsigHliStalk_temp_foglights":  {"cat": "vehicle", "order": 21.7, "ctx": "vlua", "onDown": "electrics.set_fog_lights(true)", "onUp": "electrics.set_fog_lights(false)", "title": "Foglights (Momentary)", "desc": "Momentary input for the foglights."},
+    "physicalTsigHliStalk_temp_lowbeams":   {"cat": "vehicle", "order": 21.8, "ctx": "vlua", "onDown": "electrics.setLightsState(1)", "onUp": "electrics.setLightsState(0)", "title": "Low Beams (Momentary)", "desc": "Momentary input for the low beams."},
+    "physicalTsigHliStalk_temp_highbeams":  {"cat": "vehicle", "order": 21.9, "ctx": "vlua", "onDown": "electrics.setLightsState(2)", "onUp": "electrics.setLightsState(0)", "title": "High Beams (Momentary)", "desc": "Momentary input for the high beams."},
+}
